@@ -17,7 +17,7 @@ export default function Header() {
             alt="Lok Gitew Demo test"
             className="h-8 w-auto"
           />
-          <h1 className="text-xl font-bold text-white">Lok Gitew Demo test</h1>
+          <h1 className="text-xl font-bold text-white">LOK GITEW test</h1>
         </Link>
         <div className="flex items-center gap-3">
           <button className="rounded-full bg-gray-800 p-2 text-white hover:bg-gray-700">
